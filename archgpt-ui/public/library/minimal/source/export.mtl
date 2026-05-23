@@ -1,0 +1,731 @@
+
+newmtl buisson___buisson_branche_texture
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_d feuilles_chevrefeuille.png
+map_Kd feuilles_chevrefeuille.png
+
+newmtl frene____frenefeuilles1
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_d feuilles_frene.png
+map_Kd feuilles_frene.png
+
+newmtl oak_tree___oak_banche
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_d branche_oak.png
+map_Kd branche_oak.png
+
+newmtl enduit_002_Wall_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd enduit_002.jpg
+
+newmtl enduit_004_Wall_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd enduit_004.jpg
+
+newmtl tissus_057_Wall_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd tissus_057.jpg
+
+newmtl 6ef49bd38bbb2e8d1e2ff13b2bb17291_Wall_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd 6ef49bd38bbb2e8d1e2ff13b2bb17291.jpg
+
+newmtl bois_cloture_Wall_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd bois_cloture.jpg
+
+newmtl beige_006_Wall_Entity_Material
+Kd 0.9098039269447327 0.9098039269447327 0.8784313797950745
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+
+newmtl vinyle_002_Wall_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd vinyle_002.jpg
+
+newmtl carrelage_001_Wall_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd carrelage_001.jpg
+
+newmtl enduit_004_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd enduit_004.jpg
+
+newmtl blanc_001_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+
+newmtl parquet_037_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd parquet_037.jpg
+
+newmtl bois_cloture_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd bois_cloture.jpg
+
+newmtl parquet_022_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd parquet_022.jpg
+
+newmtl vinyle_002_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd vinyle_002.jpg
+
+newmtl ground_herbe_2_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd ground_herbe_2.jpg
+
+newmtl carrelage_001_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd carrelage_001.jpg
+
+newmtl pierres_006_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd pierres_006.jpg
+
+newmtl 20171029_191052
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_d 20171029_191052.png
+map_Kd 20171029_191052.png
+
+newmtl vitrine_002_bis____mat_cadrantsg
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd horloge_00.jpg
+
+newmtl vitrine_002_bis___mat_jaune1sg
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd graviers_001.jpg
+
+newmtl vitrine_002_bis___mat_urnesg
+Kd 1 1 1
+Ks 0.2199999988079071 0.2199999988079071 0.2199999988079071
+d 1
+Ns 1
+illum 2
+map_Kd ardoise_002.jpg
+
+newmtl tex_gene_metal_006
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_d tex_gene_metal_006.png
+map_Kd tex_gene_metal_006.png
+
+newmtl 20200702-201319-edt
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd 20200702-201319-edt.jpg
+
+newmtl tex_cuir2
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd tex_cuir2.jpg
+
+newmtl ground_herbe_2
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd ground_herbe_2.jpg
+
+newmtl gazon_005
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd gazon_005.jpg
+
+newmtl cypres___mat_cypres_feuille
+Kd 1 1 1
+Ks 0.01290000043809414 0.01290000043809414 0.01290000043809414
+d 1
+illum 1
+map_Kd thuya.jpg
+
+newmtl cypres___mat_cypres_tronc
+Kd 1 1 1
+Ks 0.0551999993622303 0.0551999993622303 0.0551999993622303
+d 1
+illum 1
+map_Kd ecorce_chene.jpg
+
+newmtl vinyle_002
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd vinyle_002.jpg
+
+newmtl 6ef49bd38bbb2e8d1e2ff13b2bb17291
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd 6ef49bd38bbb2e8d1e2ff13b2bb17291.jpg
+
+newmtl pack_003_salon_fauteuil___material__112
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_bois_marron.jpg
+
+newmtl 20190602-222749-edt
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd 20190602-222749-edt.jpg
+
+newmtl tissus_059
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd tissus_059.jpg
+
+newmtl overshadow-charlen-williamson
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd overshadow-charlen-williamson.jpg
+
+newmtl d670858c8d2ffc935bc13d0a417df3fd
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd d670858c8d2ffc935bc13d0a417df3fd.jpg
+
+newmtl 6aa2af95e85dc53ae193cd68a4d87cf9
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd 6aa2af95e85dc53ae193cd68a4d87cf9.jpg
+
+newmtl bois_071
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd bois_071.jpg
+
+newmtl table_basse_009___magasine
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd magazine.jpg
+
+newmtl table_basse_009___telecommande
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_telecommandes.jpg
+
+newmtl set_001_table_basse_ronde___stone_cailloux
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd enduit_003.jpg
+
+newmtl tex_tissus_scan_bleuc_008
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd tex_tissus_scan_bleuc_008.jpg
+
+newmtl parquet_037
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd parquet_037.jpg
+
+newmtl pack_003_salon_plante___material__142
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_terreau.jpg
+
+newmtl enduit_002
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd enduit_002.jpg
+
+newmtl gazon_004
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd gazon_004.jpg
+
+newmtl 20180503-11513-mdt
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd 20180503-11513-mdt.jpg
+
+newmtl 20180424-204653-utc+2
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd 20180424-204653-utc+2.jpg
+
+newmtl metal_rouille
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd metal_rouille.jpg
+
+newmtl pack_004_salon_001_etagere_001___nopaint_livre001
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_livre1.jpg
+
+newmtl pack_004_salon_001_etagere_001___nopaint_livre002
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_livre2.jpg
+
+newmtl pack_004_salon_001_etagere_001___nopaint_livre003
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_livre3.jpg
+
+newmtl pack_004_salon_001_etagere_001___nopaint_livre004
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_livre4.jpg
+
+newmtl tissus_034
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd tissus_034.jpg
+
+newmtl pack_002_sdb_rideau___tissu_canape#1
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_tissu2.jpg
+
+newmtl chat___chat_chat_chat1
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd chat.jpg
+
+newmtl bois_110
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd bois_110.jpg
+
+newmtl 20180916-143440-pdt
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd 20180916-143440-pdt.jpg
+
+newmtl pack_003_cuisine_001_armoire_four___nopaint_bouton001
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_four2.jpg
+
+newmtl pack_003_cuisine_001_armoire_four___nopaint_fourdeux
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_four.jpg
+
+newmtl white-and-gold-laura-spring-saatchi-art
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd white-and-gold-laura-spring-saatchi-art.jpg
+
+newmtl kitchen_classic_style_base_cabinet_oven_003___lambert3sg
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd display_000.jpg
+
+newmtl kitchen_classic_style_base_cabinet_oven_003___lambert8sg
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd oven_007.jpg
+
+newmtl kitchen_classic_style_base_cabinet_oven_003___phong4sg
+Kd 1 1 1
+Ks 0.07999999821186066 0.07999999821186066 0.07999999821186066
+d 1
+Ns 1
+illum 2
+map_Kd stainless__brushed_000.jpg
+
+newmtl hotte_002___metal
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.699999988079071
+illum 2
+map_Kd metal_004.jpg
+
+newmtl hotte_002___hotte
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd electromenager.jpg
+
+newmtl ensemble_cuisine_004___metal
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.699999988079071
+illum 2
+map_Kd tex_alu2.jpg
+
+newmtl table_010___cafetiere
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.699999988079071
+illum 2
+map_Kd metal_011.jpg
+
+newmtl table_010___corbeille
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.699999988079071
+illum 2
+map_Kd enduit_016.jpg
+
+newmtl table_010___assiette
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.699999988079071
+illum 2
+map_Kd assiettes_jaune.jpg
+
+newmtl table_010___magazine
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.699999988079071
+illum 2
+map_Kd magazine_001.jpg
+
+newmtl table_010___tasse
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.699999988079071
+illum 2
+map_Kd tasse_jaune.jpg
+
+newmtl 20200903-163216-cdt
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd 20200903-163216-cdt.jpg
+
+newmtl tex_tissus_scan_beige_004
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd tex_tissus_scan_beige_004.jpg
+
+newmtl tex_tissus_scan_gris_011_ovcol565656colpic12contpic10
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd tex_tissus_scan_gris_011.jpg
+
+newmtl desserte_lit___desserte_lit_mauve
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.1000000014901161
+illum 2
+map_Kd bois_057.jpg
+
+newmtl miroir_010___mat_miroirsg
+Kd 1 1 1
+Ks 0.3400000035762787 0.3400000035762787 0.3400000035762787
+d 1
+Ns 1
+illum 2
+map_Kd mirror.nocompress.png
+
+newmtl pack_003_salon_television___material__80_1
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_ecrantv.jpg
+
+newmtl buisson___buisson_texture
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd buisson.jpg
+
+newmtl terre_003
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd terre_003.jpg
+
+newmtl tissus_098
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd tissus_098.jpg
+
+newmtl fake_mat_255_255_255_32
+Kd 1.000000 1.000000 1.000000
+Ks 0 0 0
+d 0.125490
+illum 1
+
+newmtl fake_mat_222_42_0_255
+Kd 0.870588 0.164706 0.000000
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_3_2_3_255
+Kd 0.011765 0.007843 0.011765
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_123_84_20_255
+Kd 0.482353 0.329412 0.078431
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_22_68_22_255
+Kd 0.086275 0.266667 0.086275
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_25_29_31_255
+Kd 0.098039 0.113725 0.121569
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_70_68_65_255
+Kd 0.274510 0.266667 0.254902
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_149_159_82_255
+Kd 0.584314 0.623529 0.321569
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_117_107_86_255
+Kd 0.458824 0.419608 0.337255
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_158_128_94_255
+Kd 0.619608 0.501961 0.368627
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_103_103_104_255
+Kd 0.403922 0.403922 0.407843
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_208_175_111_255
+Kd 0.815686 0.686275 0.435294
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_14_68_121_255
+Kd 0.054902 0.266667 0.474510
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_134_144_140_255
+Kd 0.525490 0.564706 0.549020
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_191_191_189_255
+Kd 0.749020 0.749020 0.741176
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_224_222_215_255
+Kd 0.878431 0.870588 0.843137
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_246_251_251_255
+Kd 0.964706 0.984314 0.984314
+Ks 0 0 0
+d 1.000000
+illum 1
